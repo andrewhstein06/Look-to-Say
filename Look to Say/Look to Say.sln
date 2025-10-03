@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.28307.1525
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "Look to Say", "Look to Say\Look to Say.pyproj", "{997FBD3A-4496-41F2-9AAE-043EFB709D61}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{997FBD3A-4496-41F2-9AAE-043EFB709D61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{997FBD3A-4496-41F2-9AAE-043EFB709D61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FA85601A-4A83-4F19-AFD1-9C4B17F8FE4F}
+	EndGlobalSection
+EndGlobal
